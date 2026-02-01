@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    min-height: 100vh;
+    color: #1f2937;
+    transition: background-image 0.5s ease-in-out;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.bg-landing {
+    background-image: url('./assets/landing.png');
+}
+
+.bg-dashboard {
+    background-image: url('./assets/dashboard_v2.png');
+}
+
+/* Glassmorphism utilities */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.75);
+    /* Slight transparency */
+    backdrop-filter: blur(12px);
+    /* Stronger blur for readability */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.glass-nav {
+    background: rgba(15, 23, 42, 0.85);
+    /* Darker navy */
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
